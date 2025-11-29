@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Campaign – [Candidate Name] for [Office]</title>
+
+  <!-- Two fonts: headings + content -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Merriweather:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="brand">
+      <h1 class="site-title">Khia Ghee</h1><style></style>
+
+    </div>
+  </header>
+
+  <main class="layout" id="main" role="main">
+    <!-- About section -->
+    <section id="about" class="card about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+
+      <div class="about-grid">
+        <!-- Candidate photo: responsive, accessible -->
+        <figure>
+          <img src="khiaghee.jpeg" alt="[Candidate Name] portrait" class="candidate-photo" />
+          <figcaption class="visually-hidden">[Candidate Name] — candidate for [Office]</figcaption>
+        </figure>
+
+        <div class="about-copy">
+          <h3 class="candidate-name">Khia Ghee</h3>
+          <p class="office">Running for: <strong>Judge of the Court of Common Pleas</strong></p>
+          <p class="party">Party: <strong>Democrat</strong></p>
+
+          <!-- Short bio -->
+          <p class="bio">
+             Bio — Emphasizes justice, fairness, and equity, especially for historically marginalized communities.  
+          </p>
+
+          <!-- Add link to the Philadelphia Citizen article for your source (replace URL below) -->
+          <p class="source">Source: <a href="[PA-Citizen-Article-URL]" target="_blank" rel="noopener">Philadelphia Citizen profile</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Donation section -->
+    <section id="donate" class="card donate" aria-labelledby="donate-heading">
+      <h2 id="donate-heading">Donate</h2>
+      <p>Your support keeps this campaign moving. Any amount helps.</p>
+
+      <!-- Donation button: replace the href with the real donation URL -->
+      <p>
+        <a class="btn donate-btn" href="[DONATION_URL]" role="button" aria-label="Donate to the campaign">Donate to the campaign</a>
+      </p>
+    </section>
+
+    <!-- Volunteer section -->
+    <section id="volunteer" class="card volunteer" aria-labelledby="volunteer-heading">
+      <h2 id="volunteer-heading">Volunteer</h2>
+      <p>Sign up to volunteer — we'll be in touch with next steps and upcoming shifts.</p>
+
+      <form class="vol-form" action="#" method="post" novalidate aria-describedby="volunteer-help">
+        <p id="volunteer-help" class="visually-hidden">Required fields are marked with an asterisk.</p>
+
+        <label for="firstName">First name <span aria-hidden="true">*</span></label>
+        <input id="firstName" name="firstName" type="text" required aria-required="true" />
+
+        <label for="lastName">Last name <span aria-hidden="true">*</span></label>
+        <input id="lastName" name="lastName" type="text" required aria-required="true" />
+
+        <label for="email">Email address <span aria-hidden="true">*</span></label>
+        <input id="email" name="email" type="email" required aria-required="true" />
+
+        <button type="submit" class="btn submit-btn">Sign Up</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p>Made by <a href=  target="_blank" rel="noopener">seanconnors1818-cmd</a></p>
+      <p class="small">© <span id="year"></span>Github</p>
+    </div>
+  </footer>
+
